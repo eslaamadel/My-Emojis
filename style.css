@@ -1,0 +1,106 @@
+:root {
+  --bluelight: #4f9edb;
+  --bluedark: #166cae;
+  --greendark: #80d87f;
+  --greenlight: #80c67f;
+  --red: #ff0202;
+  --reddarkt: #f50303;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: Baloo;
+  background: var(--bluelight);
+  color: var(--white);
+}
+
+.container {
+  padding: 20px 20px 0 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: 100%;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+#emoji-container {
+  font-size: 4rem;
+  min-width: 200px;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+}
+
+#emoji-input {
+  border: none;
+  height: 48px;
+  width: 400px;
+  border-radius: 4px;
+  font-size: 1.3rem;
+  padding-left: 12px;
+  margin-top: 40px;
+}
+
+input {
+  text-align: center;
+}
+
+input::placeholder {
+  text-align: left;
+}
+
+input:focus {
+  outline: none;
+  caret-color: transparent;
+}
+
+#emoji-btn-end {
+  display: inline;
+}
+
+button {
+  padding: 10px 20px;
+  background: var(--greendark);
+  color: var(--white);
+  border-radius: 4px;
+  border: none;
+  font-size: 1.3rem;
+  transition: 0.2s;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-group {
+  margin-top: 10px;
+  display: grid;
+  gap: 4px;
+  grid-template: repeat(2, auto) / repeat(2, 1fr);
+}
+
+#emoji-btn-end:hover,
+#emoji-btn-begin:hover {
+  background: var(--greenlight);
+}
+
+#emoji-btn-remove-end,
+#emoji-btn-remove-begin {
+  background: var(--red);
+}
+
+#emoji-btn-remove-end:hover,
+#emoji-btn-remove-begin:hover {
+  background: var(--reddarkt);
+}
